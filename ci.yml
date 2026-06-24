@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      # The whole pipeline must run clean end to end: generate -> build -> analyze.
+      - name: Generate data
+        run: python scripts/generate_data.py
+
+      - name: Build database
+        run: python scripts/build_db.py
+
+      - name: Run analysis
+        run: python scripts/run_analysis.py

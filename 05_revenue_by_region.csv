@@ -1,0 +1,9 @@
+region,country,orders,revenue,profit,avg_order_value
+APAC,Australia,780,457848.84,155259.5,586.99
+APAC,India,756,454389.47,145895.24,601.04
+West,United States,759,437553.8,140767.07,576.49
+North,United States,730,424768.88,139150.24,581.88
+Europe,Germany,709,423876.79,146822.85,597.85
+Europe,France,750,419091.57,141844.99,558.79
+East,United States,762,416202.67,134235.88,546.2
+South,United States,724,389138.97,122339.25,537.48

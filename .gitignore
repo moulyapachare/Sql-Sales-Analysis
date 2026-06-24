@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Bulky / regenerable artifacts
+data/sales.db
+data/raw/*.csv
+
+# NOTE: reports/figures/*.png and reports/results/*.csv ARE committed on purpose
+# so the README renders and reviewers can see query outputs without running code.
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Keep empty folders
+!**/.gitkeep

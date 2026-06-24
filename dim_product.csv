@@ -1,0 +1,41 @@
+product_id,product_name,category,unit_cost,unit_price
+1001,Electronics Item 1,Electronics,266.17,473.42
+1002,Electronics Item 2,Electronics,271.74,430.53
+1003,Electronics Item 3,Electronics,453.85,466.24
+1004,Electronics Item 4,Electronics,115.07,247.65
+1005,Electronics Item 5,Electronics,281.08,500.75
+1006,Electronics Item 6,Electronics,223.4,350.57
+1007,Electronics Item 7,Electronics,196.23,393.73
+1008,Electronics Item 8,Electronics,275.09,583.59
+1009,Home Item 1,Home & Kitchen,44.11,43.09
+1010,Home Item 2,Home & Kitchen,63.19,126.12
+1011,Home Item 3,Home & Kitchen,37.66,65.39
+1012,Home Item 4,Home & Kitchen,26.34,42.21
+1013,Home Item 5,Home & Kitchen,25.06,48.57
+1014,Home Item 6,Home & Kitchen,77.29,151.56
+1015,Home Item 7,Home & Kitchen,74.08,151.48
+1016,Home Item 8,Home & Kitchen,59.97,59.02
+1017,Office Item 1,Office Supplies,1.68,3.42
+1018,Office Item 2,Office Supplies,21.33,43.19
+1019,Office Item 3,Office Supplies,33.17,35.42
+1020,Office Item 4,Office Supplies,16.03,29.85
+1021,Office Item 5,Office Supplies,21.13,39.18
+1022,Office Item 6,Office Supplies,13.09,20.33
+1023,Office Item 7,Office Supplies,8.66,15.23
+1024,Office Item 8,Office Supplies,10.42,16.33
+1025,Sports Item 1,Sports & Outdoors,42.38,81.88
+1026,Sports Item 2,Sports & Outdoors,102.69,198.57
+1027,Sports Item 3,Sports & Outdoors,212.88,205.74
+1028,Sports Item 4,Sports & Outdoors,177.45,183.92
+1029,Sports Item 5,Sports & Outdoors,24.64,48.25
+1030,Sports Item 6,Sports & Outdoors,60.55,102.68
+1031,Sports Item 7,Sports & Outdoors,86.97,98.11
+1032,Sports Item 8,Sports & Outdoors,116.42,228.24
+1033,Toys Item 1,Toys & Games,57.6,116.55
+1034,Toys Item 2,Toys & Games,52.3,58.33
+1035,Toys Item 3,Toys & Games,35.99,59.05
+1036,Toys Item 4,Toys & Games,44.79,72.87
+1037,Toys Item 5,Toys & Games,47.04,92.95
+1038,Toys Item 6,Toys & Games,41.73,78.26
+1039,Toys Item 7,Toys & Games,16.87,17.46
+1040,Toys Item 8,Toys & Games,42.7,44.94
